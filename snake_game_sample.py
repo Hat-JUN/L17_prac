@@ -1,6 +1,8 @@
 import pyxel
 import time
 import random
+#practice
+
 
 # 画面サイズ
 W = 160
